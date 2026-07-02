@@ -2,6 +2,7 @@
 
 # dependencies
 node_modules/
+.venv/
 
 # Expo
 .expo/
@@ -41,3 +42,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Server audio + database (user data)
+server/audio/
+server/db/
+server/.venv/
